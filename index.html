@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>도전 골든벨 · 채점 관리</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong>도전 골든벨</strong>
+      <span>GOLDEN BELL · SCORE MANAGEMENT</span>
+    </div>
+    <nav id="mainNav" aria-label="주요 화면">
+      <button type="button" data-view="main" class="nav-active">메인</button>
+      <button type="button" data-view="settings">설정</button>
+      <button type="button" data-view="grading">실시간 채점</button>
+      <button type="button" data-view="records">전체 채점 기록</button>
+      <button type="button" data-view="results">최종 결과</button>
+    </nav>
+    <div class="save-area">
+      <span id="saveState">저장 완료</span>
+      <span id="saveTime"></span>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal">
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+      <div id="modalActions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <input id="jsonFileInput" type="file" accept=".json,application/json" hidden>
+  <script src="./script.js"></script>
+</body>
+</html>
